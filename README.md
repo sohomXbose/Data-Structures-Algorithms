@@ -69,6 +69,7 @@
 | [1890-the-latest-login-in-2020](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/1890-the-latest-login-in-2020) |
 | [1907-count-salary-categories](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/1934-confirmation-rate) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3220-odd-and-even-transactions](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/3220-odd-and-even-transactions) |
 | [3374-first-letter-capitalization-ii](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/3374-first-letter-capitalization-ii) |
 | [3421-find-students-who-improved](https://github.com/sohomXbose/Data-Structures-Algorithms/tree/master/3421-find-students-who-improved) |
