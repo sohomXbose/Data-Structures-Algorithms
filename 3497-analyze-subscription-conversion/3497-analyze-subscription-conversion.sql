@@ -3,4 +3,4 @@ SELECT user_id, ROUND(AVG(CASE WHEN activity_type='free_trial' THEN activity_dur
 FROM UserActivity
 GROUP BY user_id
 HAVING COUNT(CASE WHEN activity_type='free_trial' THEN 1 END)>0 AND COUNT(CASE WHEN activity_type='paid' THEN 1 END) >0
-ORDER BY user_id
+ORDER BY user_id;
