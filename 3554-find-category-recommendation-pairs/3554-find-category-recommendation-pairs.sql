@@ -7,4 +7,4 @@ JOIN ProductInfo p2 ON pp2.product_id=p2.product_id
 WHERE p1.category<p2.category
 GROUP BY p1.category, p2.category
 HAVING COUNT(DISTINCT pp1.user_id)>=3
-ORDER BY customer_count DESC, category1 ASC, category2 ASC
+ORDER BY customer_count DESC, category1 ASC, category2 ASC;
