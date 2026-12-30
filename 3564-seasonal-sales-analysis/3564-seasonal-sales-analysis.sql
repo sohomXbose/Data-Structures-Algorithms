@@ -7,4 +7,4 @@ ORDER BY total_quantity DESC, total_revenue DESC, category ASC) AS rn FROM x)
 SELECT season, category, total_quantity, total_revenue
 FROM r
 WHERE rn=1
-ORDER BY FIELD(season, 'Fall', 'Spring', 'Summer', 'Winter')
+ORDER BY FIELD(season, 'Fall', 'Spring', 'Summer', 'Winter');
